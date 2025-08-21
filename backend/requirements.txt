@@ -1,0 +1,13 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.0
+pydantic==2.7.4
+python-dotenv==1.0.1
+
+# LangChain core + community (we still use memory utils)
+langchain==0.2.10
+langchain-community==0.2.9
+
+# ✅ Hugging Face local inference on CPU
+transformers==4.43.3
+huggingface_hub==0.24.5
+torch==2.3.1         # CPU wheel installs fine via pip on Windows

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Study Assistant</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>📚 Study Assistant</h1>
+      <p class="muted">LangChain + HuggingFace — free & CPU-friendly</p>
+    </header>
+
+    <div class="layout">
+      <nav id="sidebar">
+        <div class="sidebar-header">
+          <button id="new-chat">＋ New chat</button>
+        </div>
+        <ul id="sessions"></ul>
+      </nav>
+
+      <main>
+        <section id="chat">
+          <div id="messages"></div>
+          <form id="chat-form">
+            <input id="user-input" type="text" autocomplete="off"
+                   placeholder="Ask: 'Explain photosynthesis simply'"/>
+            <button type="submit">Send</button>
+          </form>
+        </section>
+
+        <aside id="structured">
+          <h2>Study Plan</h2>
+          <div class="panel">
+            <h3>Key Points</h3>
+            <ul id="key-points"></ul>
+          </div>
+          <div class="panel">
+            <h3>To-Dos</h3>
+            <ol id="todos"></ol>
+          </div>
+          <div class="panel">
+            <h3>Sources</h3>
+            <ul id="sources"></ul>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <footer>
+      <span class="muted">Using <code id="model-name">llama3.2:1b</code>. Tiny models = cooler CPU.</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
